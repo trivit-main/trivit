@@ -8,92 +8,21 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <div class="tab-selector"></div>
-        <!-- <div class="tab-hover" aria-hidden="true"></div> -->
-
-        <div class="left">
-            <div class="logo">
-                <a href="./" aria-label="Go to Trivit home">
-                    <img src="Trivit Logo Light Square.png" alt="Trivit Logo">
-                </a>
-            </div>
-            <nav class="tabs">
-                <ul>
-                    <li class="tab active" data-tab="home"><a class="tab-link" href="./">HOME</a></li>
-                    <li class="tab" data-tab="os"><a class="tab-link" href="os/">OS</a></li>
-                    <li class="tab" data-tab="browser"><a class="tab-link" href="browser/">BROWSER</a></li>
-                    <li class="tab" data-tab="games"><a class="tab-link" href="games/">GAMES</a></li>
-                </ul>
-            </nav>
-        </div>
-
-        <div class="right">
-            <div class="search-bar tab">
-                <input type="text" placeholder="search">
-            </div>
-            <button class="auth-trigger tab" type="button" aria-controls="auth-panel" aria-expanded="false" aria-haspopup="dialog">
-                LOG IN
-            </button>
-        </div>
+    <header class="site-header">
+        <a class="logo control" href="./" aria-label="Trivit home" aria-current="page">
+            <span class="control-face"><img src="./Trivit Logo Light Rounded.png" alt="" width="34" height="34"></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a class="tab-link control" href="./os/"><span class="control-face">OS</span></a>
+            <a class="tab-link control" href="./games/"><span class="control-face">GAMES</span></a>
+        </nav>
+        <button class="auth-trigger control" type="button" aria-controls="auth-panel" aria-expanded="false" aria-haspopup="dialog"><span class="control-face">LOG IN</span></button>
     </header>
 
-    <div class="auth-overlay" aria-hidden="true"></div>
-    <section class="auth-panel" id="auth-panel" aria-hidden="true" aria-labelledby="auth-title" role="dialog" aria-modal="true">
-        <button class="auth-close" type="button" aria-label="Close access panel"></button>
-        <h2 id="auth-title">LOGIN TO TRIVIT</h2>
-        <form class="auth-form" id="auth-login-form" data-auth-mode="login">
-            <label class="auth-field" for="auth-email">
-                <span class="auth-field-label">email</span>
-                <input id="auth-email" name="email" type="email" autocomplete="email" required>
-            </label>
-            <label class="auth-field" for="auth-password">
-                <span class="auth-field-label">password</span>
-                <input id="auth-password" name="password" type="password" autocomplete="current-password" required>
-            </label>
-            <button class="auth-submit" type="submit">LOG IN</button>
-            <div class="auth-provider-separator" aria-hidden="true">or</div>
-            <button class="auth-google-button" type="button">LOG IN WITH GOOGLE</button>
-            <div class="auth-mode-switch">
-                <span class="auth-mode-label">DON'T HAVE AN ACCOUNT?</span>
-                <button class="auth-mode-toggle" type="button">SIGN IN</button>
-            </div>
-            <p class="auth-feedback" role="status" aria-live="polite"></p>
-        </form>
-    </section>
-    <section class="account-panel" id="account-panel" aria-hidden="true" aria-labelledby="account-title" role="dialog" aria-modal="true">
-        <button class="account-close" type="button" aria-label="Close account menu"></button>
-        <h2 id="account-title">Hello, User!</h2>
-        <p class="account-copy">Choose what you want to open next.</p>
-        <div class="account-menu-list">
-            <button class="account-menu-item" type="button">Profile</button>
-            <button class="account-menu-item" type="button">Saved Items</button>
-            <button class="account-menu-item" type="button">Downloads</button>
-            <button class="account-menu-item" type="button">Settings</button>
-            <button class="account-menu-item account-menu-logout" type="button">Log Out</button>
-        </div>
-        <p class="account-feedback" role="status" aria-live="polite"></p>
-    </section>
-
     <main class="page-main">
-        <section class="page-placeholder" aria-labelledby="page-title">
-            <p class="page-kicker">Coming soon</p>
-            <h1 id="page-title">Home</h1>
-            <p class="page-path">/</p>
-        </section>
+        <h1 class="placeholder-label">placeholder</h1>
     </main>
 
-    <footer>
-        <nav class="footer-tabs" aria-label="Footer navigation">
-            <ul>
-                <li><a href="help/">HELP</a></li>
-                <li><a href="faq/">FAQ</a></li>
-                <li><a href="about/">ABOUT US</a></li>
-            </ul>
-        </nav>
-    </footer>
-
-    <script src="script.js"></script>
-    <script type="module" src="auth.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
