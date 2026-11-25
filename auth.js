@@ -108,9 +108,9 @@ function initializeAuth() {
             googleSuccess: 'Google sign-in successful'
         },
         register: {
-            submit: 'SIGN IN',
+            submit: 'SIGN UP',
             loading: 'Creating account...',
-            google: 'SIGN IN WITH GOOGLE',
+            google: 'SIGN UP WITH GOOGLE',
             googleLoading: 'Opening Google...',
             success: 'Account created',
             googleSuccess: 'Google sign-in successful'
@@ -138,13 +138,13 @@ function initializeAuth() {
         passwordInput.disabled = isLoading;
         submitButton.disabled = isLoading;
         modeToggle.disabled = isLoading;
-        submitButton.textContent = action === 'email'
+        submitButton.firstElementChild.textContent = action === 'email'
             ? modeConfig[currentMode].loading
             : modeConfig[currentMode].submit;
 
         if (googleButton) {
             googleButton.disabled = isLoading;
-            googleButton.textContent = action === 'google'
+            googleButton.firstElementChild.textContent = action === 'google'
                 ? modeConfig[currentMode].googleLoading
                 : modeConfig[currentMode].google;
         }
