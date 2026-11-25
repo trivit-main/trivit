@@ -8,52 +8,26 @@
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-    <header>
-        <div class="tab-selector"></div>
-        <!-- <div class="tab-hover" aria-hidden="true"></div> -->
-
-        <div class="left">
-            <div class="logo">
-                <a href="../" aria-label="Go to Trivit home">
-                    <img src="../Trivit Logo Light Square.png" alt="Trivit Logo">
-                </a>
-            </div>
-            <nav class="tabs">
-                <ul>
-                    <li class="tab" data-tab="home"><a class="tab-link" href="../">HOME</a></li>
-                    <li class="tab" data-tab="os"><a class="tab-link" href="../os/">OS</a></li>
-                    <li class="tab" data-tab="browser"><a class="tab-link" href="../browser/">BROWSER</a></li>
-                    <li class="tab active" data-tab="games"><a class="tab-link" href="../games/">GAMES</a></li>
-                </ul>
-            </nav>
-        </div>
-
-        <div class="right">
-            <div class="search-bar tab">
-                <input type="text" placeholder="search">
-            </div>
-        </div>
+    <header class="site-header">
+        <a class="logo control" href="../" aria-label="Trivit home">
+            <span class="control-face"><img src="../Trivit Logo Light Rounded.png" alt="" width="34" height="34"></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a class="tab-link control" href="../os/"><span class="control-face">OS</span></a>
+            <a class="tab-link control" href="../games/" aria-current="page"><span class="control-face">GAMES</span></a>
+        </nav>
+        <button class="auth-trigger control" type="button" aria-controls="auth-panel" aria-expanded="false" aria-haspopup="dialog"><span class="control-face">LOG IN</span></button>
     </header>
 
     <main class="page-main">
-        <section class="page-placeholder game-download-hero" aria-labelledby="page-title">
-            <div class="game-download-copy">
-                <img class="game-download-logo" src="../Trivit Spond Logo Light.png" alt="Trivit Spond logo">
-                <h1 id="page-title" class="game-download-label">Trivit Spond</h1>
-            </div>
-            <a class="game-download-button" href="./Trivit-Spond-0.7.1-win64.msi" download="Trivit-Spond-0.7.1-win64.msi">Download</a>
+        <section class="window-body download-card" aria-labelledby="download-title">
+            <img class="download-logo" src="../Trivit Spond Logo Light.png" width="160" height="160" alt="">
+            <h1 class="download-title" id="download-title">Trivit Spond</h1>
+            <a class="control download-button" href="./Trivit-Spond-0.7.1-win64.msi" download="Trivit-Spond-0.7.1-win64.msi">
+                <span class="control-face">Download</span>
+            </a>
         </section>
     </main>
-
-    <footer>
-        <nav class="footer-tabs" aria-label="Footer navigation">
-            <ul>
-                <li><a href="../help/">HELP</a></li>
-                <li><a href="../faq/">FAQ</a></li>
-                <li><a href="../about/">ABOUT US</a></li>
-            </ul>
-        </nav>
-    </footer>
 
     <script src="../script.js"></script>
 </body>
